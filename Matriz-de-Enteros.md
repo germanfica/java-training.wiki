@@ -1,5 +1,5 @@
-# esTriangularInferior.
-class in xyz.germanfica.util.MatrizEntero
+# MatrizEntero.esTriangularInferior(matriz).
+
 ## Parámetros
 
 ## Retorna
