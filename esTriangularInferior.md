@@ -1,4 +1,4 @@
-# [MatrizEntero](/germanfica/java-training/wiki/Matriz-de-Enteros).esTriangularInferior(matriz).
+# [MatrizEntero](./Matriz-de-Enteros).esTriangularInferior(matriz).
 
 ## Parámetros
 
