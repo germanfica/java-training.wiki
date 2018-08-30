@@ -1,4 +1,4 @@
-# MatrizEntero.esTriangularInferior(matriz).
+# [MatrizEntero](#esTriangularInferior).esTriangularInferior(matriz).
 
 ## Parámetros
 
