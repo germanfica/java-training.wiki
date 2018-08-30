@@ -1,1 +1,1 @@
-Welcome to the java-training wiki!
+Documentación oficial: [https://germanfica.xyz/java-training/docs](https://germanfica.xyz/java-training/docs)
