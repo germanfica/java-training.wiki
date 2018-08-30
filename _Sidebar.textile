@@ -1,4 +1,4 @@
 * "Home":./
-    * MatrizEntero
++ MatrizEntero
 + Item B
     + Item B 1
