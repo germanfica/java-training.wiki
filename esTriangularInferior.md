@@ -1,4 +1,4 @@
-# [MatrizEntero](#Matriz-de-Enteros).esTriangularInferior(matriz).
+# [MatrizEntero](/Matriz-de-Enteros).esTriangularInferior(matriz).
 
 ## Parámetros
 
