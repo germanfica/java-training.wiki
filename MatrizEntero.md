@@ -36,7 +36,7 @@ public class Ejemplo {
         matrizTraspuesta = MatrizEntero.trasponer(matriz);
 
         // Mostramos la matriz transpuesta
-        MatrizEntero.mostrar(matrizTraspuesta);
+        [MatrizEntero.mostrar](#matrizenteromostrar)(matrizTraspuesta);
     }
 }
 ```
