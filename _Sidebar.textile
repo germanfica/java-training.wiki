@@ -1,2 +1,3 @@
 * "Home":./
 * "MatrizEntero":./MatrizEntero
+** "trasponer":./MatrizEntero#matrizenterotrasponer
