@@ -1,3 +1,5 @@
+# MatrizEntero.trasponer
+public static int[][] trasponer(int[][] matriz);
 ## Descripción
 Traspone una matriz de enteros.
 ```java
