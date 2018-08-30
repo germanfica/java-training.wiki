@@ -1,5 +1,4 @@
-# MatrizEntero.esTriangularInferior(matriz).
-
+# MatrizEntero
 ## Parámetros
 
 ## Retorna
